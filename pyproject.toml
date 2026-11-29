@@ -163,5 +163,6 @@ include = [
     "csp_adapter_discord/tests/test_adapter.py",
 ]
 [tool.ty.overrides.rules]
-invalid-return-type = "ignore"
+invalid-explicit-return = "ignore"
+invalid-implicit-return = "ignore"
 invalid-type-form = "ignore"
